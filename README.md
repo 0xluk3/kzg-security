@@ -12,7 +12,7 @@ e(C − y·[1]₁, [1]₂) = e(π, [τ]₂ − z·[1]₂)
 
 KZG sits under most PLONK verifiers and under every Ethereum blob. The scheme itself is small and well understood. The bugs live in the code around it: the setup, the Fiat–Shamir transcript, the verifier equation, point decoding and batching. The 22 items below cover those parts, each with public findings where they exist.
 
-The full explanation, built step by step from the factor theorem up, with a worked example and an interactive walkthrough of the verification equation: https://www.luk3.tech/blog/kzg-security-checklist
+The full explanation, built step by step from the factor theorem up, with a worked example and an interactive walkthrough of the verification equation: https://www.luk3.tech/blog/building-securing-kzg
 
 ## Using it with an AI assistant
 
